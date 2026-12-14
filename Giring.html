@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Resmi Kalurahan Giring | Kapanewon Paliyan, Gunungkidul - KKN UDB</title>
+    <!-- Google Fonts: Plus Jakarta Sans & Playfair Display untuk sentuhan budaya DIY -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        emerald: {
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            200: '#a7f3d0',
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065f46',
+                            900: '#064e3b',
+                            950: '#022c22',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                            700: '#b45309',
+                        },
+                        cream: {
+                            50: '#fafaf9',
+                            100: '#f5f5f4',
+                            200: '#e7e5e4',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #fafaf9; }
+        ::-webkit-scrollbar-thumb { background: #065f46; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #047857; }
+        .tab-active {
+            border-bottom: 3px solid #d97706;
+            color: #065f46;
+            font-weight: 700;
+        }
+        .dark .tab-active {
+            color: #fbbf24;
+        }
+        .batik-pattern {
+            background-image: radial-gradient(rgba(217, 119, 6, 0.15) 1.5px, transparent 1.5px), radial-gradient(rgba(167, 243, 208, 0.1) 1.5px, #022c22 1.5px);
+            background-size: 32px 32px;
+            background-position: 0 0, 16px 16px;
+        }
+    </style>
+</head>
+<body class="bg-cream-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-amber-200 selection:text-emerald-950 transition-colors duration-300">
+
+    <!-- ==================== 1. NAVBAR RESPONSIF ==================== -->
+    <header class="sticky top-0 z-50 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-emerald-900/10 dark:border-slate-800 shadow-sm">
+        <!-- Top Info Bar Keistimewaan DIY -->
+        <div class="hidden md:block bg-emerald-950 text-emerald-100 text-xs py-1.5 border-b border-amber-500/20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+                <div class="flex items-center space-x-5">
+                    <span class="flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-amber-400"></i> Kapanewon Paliyan, Kab. Gunungkidul, Daerah Istimewa Yogyakarta</span>
+                    <span class="flex items-center gap-1.5"><i data-lucide="clock" class="w-3.5 h-3.5 text-amber-400"></i> Pelayanan: Senin - Jumat (08.00 - 15.30 WIB)</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="bg-amber-500/20 text-amber-300 px-2.5 py-0.5 rounded-full text-[11px] font-semibold border border-amber-500/30">
+                        ✨ Program Kerja KKN Universitas Duta Bangsa (UDB) Surakarta
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Navbar -->
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 md:h-20">
+                <!-- Logo Kalurahan Giring / Gunungkidul -->
+                <a href="#beranda" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-emerald-800 to-emerald-950 border-2 border-amber-500/60 flex items-center justify-center text-amber-400 shadow-md group-hover:scale-105 transition-transform">
+                        <i data-lucide="shield" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <span class="font-serif font-bold text-lg md:text-xl text-emerald-950 dark:text-white block leading-tight tracking-tight">KALURAHAN GIRING</span>
+                        <span class="text-[11px] font-semibold text-amber-700 dark:text-amber-400 block uppercase tracking-wider">Kapanewon Paliyan • Gunungkidul</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden xl:flex items-center space-x-1">
+                    <a href="#beranda" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 dark:text-slate-200 hover:text-emerald-800 hover:bg-emerald-50 dark:hover:bg-slate-800 transition">Beranda</a>
+                    <a href="#profil" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 dark:text-slate-200 hover:text-emerald-800 hover:bg-emerald-50 dark:hover:bg-slate-800 transition">Profil & Sejarah</a>
+                    <a href="#pemerintahan" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 dark:text-slate-200 hover:text-emerald-800 hover:bg-emerald-50 dark:hover:bg-slate-800 transition">Pemerintahan</a>
+                    <a href="#demografi" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 dark:text-slate-200 hover:text-emerald-800 hover:bg-emerald-50 dark:hover:bg-slate-800 transition">Demografi</a>
+                    <a href="#potensi" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 dark:text-slate-200 hover:text-emerald-800 hover:bg-emerald-50 dark:hover:bg-slate-800 transition">Potensi & UMKM</a>
+                    <a href="#layanan" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 dark:text-slate-200 hover:text-emerald-800 hover:bg-emerald-50 dark:hover:bg-slate-800 transition">Layanan</a>
+                    <a href="#berita" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 dark:text-slate-200 hover:text-emerald-800 hover:bg-emerald-50 dark:hover:bg-slate-800 transition">Berita & Aspirasi</a>
+                </div>
+
+                <!-- Right Actions: Dark Mode & Quick Service -->
+                <div class="hidden sm:flex items-center gap-2.5">
+                    <button id="theme-toggle" aria-label="Ganti Tema Gelap/Terang" class="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-amber-400 hover:bg-emerald-100 transition">
+                        <i data-lucide="moon" id="theme-icon-dark" class="w-5 h-5"></i>
+                        <i data-lucide="sun" id="theme-icon-light" class="w-5 h-5 hidden"></i>
+                    </button>
+                    <a href="#layanan" class="px-4 py-2.5 rounded-xl text-sm font-bold bg-emerald-800 hover:bg-emerald-900 text-white border border-amber-500/40 shadow-sm transition flex items-center gap-1.5">
+                        <i data-lucide="file-text" class="w-4 h-4 text-amber-400"></i> Layanan Mandiri
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center gap-2 xl:hidden">
+                    <button id="theme-toggle-mobile" aria-label="Ganti Tema" class="sm:hidden p-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-amber-400">
+                        <i data-lucide="moon" class="w-5 h-5"></i>
+                    </button>
+                    <button id="mobile-menu-btn" aria-label="Buka Menu" class="p-2.5 rounded-xl text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-slate-800 focus:outline-none">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden xl:hidden bg-white dark:bg-slate-900 border-t border-emerald-100 dark:border-slate-800 px-4 pt-2 pb-5 space-y-1 shadow-xl">
+            <a href="#beranda" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-slate-800">Beranda</a>
+            <a href="#profil" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-slate-800">Profil & Sejarah Kalurahan</a>
+            <a href="#pemerintahan" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-slate-800">Pemerintahan & Padukuhan</a>
+            <a href="#demografi" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-slate-800">Data Statistik & Demografi</a>
+            <a href="#potensi" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-slate-800">Potensi Wisata, Budaya & UMKM</a>
+            <a href="#layanan" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-slate-800">Panduan Layanan Administrasi</a>
+            <a href="#berita" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-slate-800">Berita & Aspirasi Warga</a>
+        </div>
+    </header>
+
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section id="beranda" class="relative overflow-hidden batik-pattern bg-emerald-950 text-white pt-14 pb-28 md:pt-24 md:pb-36">
+        <!-- Decorative Radial Glow -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-emerald-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-900/90 border border-amber-500/40 text-amber-300 text-xs sm:text-sm font-semibold shadow-sm">
+                        <i data-lucide="sparkles" class="w-4 h-4 text-amber-400"></i>
+                        <span>Portal Digital Resmi Kalurahan Istimewa DIY</span>
+                    </div>
+
+                    <h1 class="font-serif font-extrabold text-4xl sm:text-5xl md:text-6xl leading-tight tracking-tight text-white">
+                        Sugeng Rawuh ing <span class="text-amber-400">Kalurahan Giring</span>
+                    </h1>
+
+                    <p class="font-semibold text-emerald-200 text-base sm:text-xl tracking-wide">
+                        Kapanewon Paliyan, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta
+                    </p>
+
+                    <p class="text-emerald-100/85 text-sm sm:text-base max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Menyajikan keterbukaan informasi pemerintahan kalurahan, pelestarian seni budaya Jawa, katalog produk UMKM unggulan lokal, serta panduan pelayanan administrasi kependudukan yang cepat dan transparan.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
+                        <a href="#profil" class="px-7 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-emerald-950 font-extrabold text-sm sm:text-base shadow-lg shadow-amber-950/30 transition flex items-center justify-center gap-2">
+                            <i data-lucide="compass" class="w-5 h-5"></i> Jelajahi Profil
+                        </a>
+                        <a href="#layanan" class="px-7 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-emerald-400/30 text-white font-bold text-sm sm:text-base transition flex items-center justify-center gap-2">
+                            <i data-lucide="file-check-2" class="w-5 h-5 text-amber-300"></i> Layanan Mandiri Warga
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Card Visual -->
+                <div class="lg:col-span-5">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-emerald-900">
+                        <img src="https://placehold.co/800x620/064e3b/fef3c7?text=Balai+Kalurahan+Giring+%26+Alam+Paliyan" 
+                             alt="Balai Kalurahan Giring Kapanewon Paliyan" 
+                             class="w-full h-72 sm:h-80 md:h-96 object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-emerald-950 via-emerald-950/40 to-transparent"></div>
+                        <div class="absolute bottom-0 inset-x-0 p-6">
+                            <span class="inline-block bg-amber-500 text-emerald-950 text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full mb-2">
+                                Handayani • Gumregah Mbangun Desa
+                            </span>
+                            <h3 class="font-serif font-bold text-xl text-white">Kalurahan Giring, Paliyan</h3>
+                            <p class="text-xs text-emerald-200 mt-1">Sinergi Pemerintah Kalurahan & Mahasiswa KKN Universitas Duta Bangsa Surakarta</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kartu Ringkasan Info Cepat (Floating Cards) -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-16 relative z-20">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+            <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 shadow-lg border border-emerald-900/10 dark:border-slate-800 flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-300 flex items-center justify-center shrink-0">
+                    <i data-lucide="mail-check" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase">Kode Pos Wilayah</p>
+                    <p class="font-serif font-extrabold text-xl sm:text-2xl text-emerald-950 dark:text-white">55871</p>
+                </div>
+            </div>
+
+            <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 shadow-lg border border-emerald-900/10 dark:border-slate-800 flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-400 flex items-center justify-center shrink-0">
+                    <i data-lucide="maximize-2" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase">Luas Wilayah</p>
+                    <p class="font-serif font-extrabold text-xl sm:text-2xl text-emerald-950 dark:text-white">± 11,42 <span class="text-xs font-sans font-normal text-slate-500">km²</span></p>
+                </div>
+            </div>
+
+            <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 shadow-lg border border-emerald-900/10 dark:border-slate-800 flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-300 flex items-center justify-center shrink-0">
+                    <i data-lucide="map-pinned" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase">Wilayah Administrasi</p>
+                    <p class="font-serif font-extrabold text-xl sm:text-2xl text-emerald-950 dark:text-white">8 <span class="text-xs font-sans font-normal text-slate-500">Padukuhan</span></p>
+                </div>
+            </div>
+
+            <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 shadow-lg border border-emerald-900/10 dark:border-slate-800 flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-400 flex items-center justify-center shrink-0">
+                    <i data-lucide="phone-call" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase">Balai Kalurahan</p>
+                    <p class="font-bold text-sm sm:text-base text-emerald-950 dark:text-white mt-0.5">0812-2789-5587</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. PROFIL & SEJARAH KALURAHAN GIRING ==================== -->
+    <section id="profil" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-24">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+            <span class="text-amber-700 dark:text-amber-400 font-bold text-xs uppercase tracking-widest bg-amber-100 dark:bg-amber-900/40 px-3.5 py-1 rounded-full">Jati Diri & Geografis</span>
+            <h2 class="font-serif font-extrabold text-3xl sm:text-4xl text-emerald-950 dark:text-white mt-3">Profil & Sejarah Kalurahan Giring</h2>
+            <p class="text-slate-600 dark:text-slate-400 mt-3 text-sm sm:text-base">Warisan sejarah luhur, arah pembangunan kalurahan, serta letak geografis di kawasan perbukitan karst Kapanewon Paliyan.</p>
+        </div>
+
+        <!-- Tabs Profil -->
+        <div class="flex flex-wrap justify-center gap-3 sm:gap-8 border-b border-slate-200 dark:border-slate-800 mb-10">
+            <button onclick="switchProfileTab('sejarah')" id="tab-sejarah" class="profile-tab tab-active px-4 py-3 text-sm sm:text-base transition flex items-center gap-2">
+                <i data-lucide="scroll-text" class="w-4 h-4"></i> Sejarah Kalurahan
+            </button>
+            <button onclick="switchProfileTab('visimisi')" id="tab-visimisi" class="profile-tab px-4 py-3 text-sm sm:text-base text-slate-600 dark:text-slate-400 hover:text-emerald-800 transition flex items-center gap-2">
+                <i data-lucide="target" class="w-4 h-4"></i> Visi & Misi
+            </button>
+            <button onclick="switchProfileTab('peta')" id="tab-peta" class="profile-tab px-4 py-3 text-sm sm:text-base text-slate-600 dark:text-slate-400 hover:text-emerald-800 transition flex items-center gap-2">
+                <i data-lucide="map" class="w-4 h-4"></i> Peta & Batas Wilayah
+            </button>
+        </div>
+
+        <!-- Tab 1: Sejarah Kalurahan Giring -->
+        <div id="content-sejarah" class="profile-content grid lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-5">
+                <div class="rounded-3xl overflow-hidden border-2 border-amber-500/30 shadow-lg bg-emerald-950">
+                    <img src="https://placehold.co/600x500/065f46/fef3c7?text=Petilasan+%26+Budaya+Jawa+Giring" alt="Sejarah Kalurahan Giring" class="w-full h-80 object-cover">
+                    <div class="p-5 bg-emerald-950 text-white">
+                        <p class="text-xs text-amber-400 font-bold uppercase tracking-wider">Napak Tilas Sejarah Mataram</p>
+                        <p class="text-sm text-emerald-100 mt-1">Kalurahan Giring memiliki keterkaitan erat dengan sejarah Ki Ageng Giring pada era Kerajaan Mataram Islam.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-7 bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 shadow-sm border border-emerald-900/10 dark:border-slate-800 space-y-4">
+                <h3 class="font-serif font-bold text-2xl text-emerald-950 dark:text-white">Asal-Usul & Tradisi Luhur Kalurahan Giring</h3>
+                <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
+                    Kalurahan Giring merupakan salah satu kalurahan di wilayah Kapanewon Paliyan, Kabupaten Gunungkidul yang memiliki akar sejarah dan budaya Jawa yang sangat kuat. Nama <strong>"Giring"</strong> erat kaitannya dengan kisah legendaris tokoh leluhur <em>Ki Ageng Giring</em> yang dikenal arif, bijaksana, dan menjunjung tinggi nilai-nilai pengabdian serta tirakat pada masa awal berdirinya Mataram Islam.
+                </p>
+                <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
+                    Hingga kini, masyarakat Kalurahan Giring tetap memegang teguh filosofi guyub rukun, gotong royong, serta melestarikan adat tradisi seperti <em>Rasulan (Bersih Kalurahan)</em>, kenduri, dan kesenian karawitan sebagai bagian dari keistimewaan Daerah Istimewa Yogyakarta.
+                </p>
+                <div class="pt-3 grid sm:grid-cols-3 gap-3">
+                    <div class="bg-cream-50 dark:bg-slate-800 p-3.5 rounded-2xl border border-amber-500/20">
+                        <span class="text-xs text-amber-700 dark:text-amber-400 font-bold block">Tradisi Tahunan</span>
+                        <span class="text-sm font-bold text-slate-800 dark:text-white">Rasulan / Bersih Desa</span>
+                    </div>
+                    <div class="bg-cream-50 dark:bg-slate-800 p-3.5 rounded-2xl border border-amber-500/20">
+                        <span class="text-xs text-amber-700 dark:text-amber-400 font-bold block">Kearifan Lokal</span>
+                        <span class="text-sm font-bold text-slate-800 dark:text-white">Gugur Gunung & Sambatan</span>
+                    </div>
+                    <div class="bg-cream-50 dark:bg-slate-800 p-3.5 rounded-2xl border border-amber-500/20">
+                        <span class="text-xs text-amber-700 dark:text-amber-400 font-bold block">Status Wilayah</span>
+                        <span class="text-sm font-bold text-slate-800 dark:text-white">Kalurahan Budaya DIY</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 2: Visi & Misi -->
+        <div id="content-visimisi" class="profile-content hidden grid md:grid-cols-12 gap-6">
+            <div class="md:col-span-5 bg-gradient-to-br from-emerald-900 to-emerald-950 text-white rounded-3xl p-8 shadow-lg border border-amber-500/30 flex flex-col justify-center">
+                <div class="w-12 h-12 rounded-2xl bg-amber-500/20 border border-amber-400/40 flex items-center justify-center mb-5 text-amber-400">
+                    <i data-lucide="crown" class="w-7 h-7"></i>
+                </div>
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Visi Kalurahan Giring</span>
+                <h3 class="font-serif font-bold text-2xl sm:text-3xl mt-2 leading-snug">
+                    “Terwujudnya Kalurahan Giring yang Maju, Mandiri, Sejahtera, Berbudaya, dan Berakhlak Mulia dalam Bingkai Keistimewaan Yogyakarta.”
+                </h3>
+            </div>
+            <div class="md:col-span-7 bg-white dark:bg-slate-900 rounded-3xl p-8 shadow-sm border border-emerald-900/10 dark:border-slate-800">
+                <h3 class="font-serif font-bold text-xl text-emerald-950 dark:text-white mb-5 flex items-center gap-2.5">
+                    <i data-lucide="list-checks" class="w-6 h-6 text-amber-600"></i> Misi Pembangunan Kalurahan
+                </h3>
+                <ul class="space-y-4 text-sm sm:text-base text-slate-700 dark:text-slate-300">
+                    <li class="flex items-start gap-3.5">
+                        <span class="w-7 h-7 rounded-full bg-emerald-800 text-amber-300 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
+                        <span>Menyelenggarakan tata kelola pemerintahan kalurahan yang bersih, transparan, akuntabel, dan berbasis pelayanan publik digital.</span>
+                    </li>
+                    <li class="flex items-start gap-3.5">
+                        <span class="w-7 h-7 rounded-full bg-emerald-800 text-amber-300 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
+                        <span>Mengoptimalkan potensi pertanian lahan kering, peternakan, dan penguatan daya saing UMKM lokal berbasis sumber daya alam desa.</span>
+                    </li>
+                    <li class="flex items-start gap-3.5">
+                        <span class="w-7 h-7 rounded-full bg-emerald-800 text-amber-300 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
+                        <span>Melestarikan adat istiadat, kesenian tradisional Jawa, serta mengembangkan potensi wisata sejarah dan alam karst Paliyan.</span>
+                    </li>
+                    <li class="flex items-start gap-3.5">
+                        <span class="w-7 h-7 rounded-full bg-emerald-800 text-amber-300 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">4</span>
+                        <span>Meningkatkan kualitas kesehatan warga, ketahanan pangan keluarga, serta pemerataan infrastruktur jalan antar-padukuhan.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Tab 3: Peta & Batas Geografis -->
+        <div id="content-peta" class="profile-content hidden grid lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-5 bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 shadow-sm border border-emerald-900/10 dark:border-slate-800 space-y-5">
+                <h3 class="font-serif font-bold text-xl text-emerald-950 dark:text-white">Batas Wilayah Administratif</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400">Kalurahan Giring terletak di bagian selatan-tengah Kapanewon Paliyan dengan topografi perbukitan karst Gunung Sewu yang subur.</p>
+                <div class="space-y-3 text-sm">
+                    <div class="p-3.5 rounded-2xl bg-cream-50 dark:bg-slate-800 border border-emerald-900/10 flex justify-between items-center">
+                        <span class="font-semibold text-slate-500 dark:text-slate-400">Sebelah Utara</span>
+                        <span class="font-bold text-emerald-900 dark:text-emerald-300">Kalurahan Karangasem</span>
+                    </div>
+                    <div class="p-3.5 rounded-2xl bg-cream-50 dark:bg-slate-800 border border-emerald-900/10 flex justify-between items-center">
+                        <span class="font-semibold text-slate-500 dark:text-slate-400">Sebelah Selatan</span>
+                        <span class="font-bold text-emerald-900 dark:text-emerald-300">Kalurahan Girikarto & Krambilsawit</span>
+                    </div>
+                    <div class="p-3.5 rounded-2xl bg-cream-50 dark:bg-slate-800 border border-emerald-900/10 flex justify-between items-center">
+                        <span class="font-semibold text-slate-500 dark:text-slate-400">Sebelah Timur</span>
+                        <span class="font-bold text-emerald-900 dark:text-emerald-300">Kalurahan Sodo & Mulusan</span>
+                    </div>
+                    <div class="p-3.5 rounded-2xl bg-cream-50 dark:bg-slate-800 border border-emerald-900/10 flex justify-between items-center">
+                        <span class="font-semibold text-slate-500 dark:text-slate-400">Sebelah Barat</span>
+                        <span class="font-bold text-emerald-900 dark:text-emerald-300">Kalurahan Grogol & Pampang</span>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-7 bg-white dark:bg-slate-900 rounded-3xl p-6 shadow-sm border border-emerald-900/10 dark:border-slate-800">
+                <div class="flex items-center justify-between mb-3">
+                    <h4 class="font-bold text-base text-emerald-950 dark:text-white flex items-center gap-2">
+                        <i data-lucide="map-pin" class="w-5 h-5 text-amber-600"></i> Peta Lokasi Balai Kalurahan Giring
+                    </h4>
+                    <span class="text-xs font-semibold text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-900/40 px-2.5 py-1 rounded-full">Koordinat: -8.0265, 110.5280</span>
+                </div>
+                <div class="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700 aspect-video">
+                    <iframe 
+                        title="Peta Kalurahan Giring Paliyan Gunungkidul"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=110.5050%2C-8.0450%2C110.5550%2C-8.0050&amp;layer=mapnik&amp;marker=-8.0265%2C110.5280" 
+                        class="w-full h-full border-0" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. PEMERINTAHAN KALURAHAN & WILAYAH PADUKUHAN ==================== -->
+    <section id="pemerintahan" class="bg-cream-100/80 dark:bg-slate-900/60 py-20 md:py-24 border-y border-emerald-900/10 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-amber-700 dark:text-amber-400 font-bold text-xs uppercase tracking-widest bg-amber-100 dark:bg-amber-900/40 px-3.5 py-1 rounded-full">Kelembagaan Keistimewaan DIY</span>
+                <h2 class="font-serif font-extrabold text-3xl sm:text-4xl text-emerald-950 dark:text-white mt-3">Struktur Pamong Kalurahan Giring</h2>
+                <p class="text-slate-600 dark:text-slate-400 mt-3 text-sm sm:text-base">Susunan Pamong Kalurahan berdasarkan nomenklatur Keistimewaan Daerah Istimewa Yogyakarta.</p>
+            </div>
+
+            <!-- Lurah & Carik Highlight -->
+            <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto mb-8">
+                <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 border-2 border-amber-500/40 shadow-md flex items-center gap-5">
+                    <img src="https://placehold.co/220x220/065f46/fef3c7?text=Lurah+Giring" alt="Lurah Giring" class="w-24 h-24 rounded-2xl object-cover border-2 border-amber-500 shrink-0">
+                    <div>
+                        <span class="text-[11px] font-extrabold uppercase tracking-wider bg-amber-500 text-emerald-950 px-3 py-0.5 rounded-full">Lurah Kalurahan Giring</span>
+                        <h3 class="font-serif font-bold text-xl text-emerald-950 dark:text-white mt-2">Joko Wahyudi, S.IP.</h3>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Pemimpin Penyelenggaraan Pemerintahan, Pembangunan, dan Kemasyarakatan Kalurahan.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-emerald-900/15 dark:border-slate-800 shadow-sm flex items-center gap-5">
+                    <img src="https://placehold.co/220x220/047857/ffffff?text=Carik+Giring" alt="Carik Giring" class="w-24 h-24 rounded-2xl object-cover border-2 border-emerald-600 shrink-0">
+                    <div>
+                        <span class="text-[11px] font-extrabold uppercase tracking-wider bg-emerald-800 text-white px-3 py-0.5 rounded-full">Carik (Sekretaris Kalurahan)</span>
+                        <h3 class="font-serif font-bold text-xl text-emerald-950 dark:text-white mt-2">Drs. Sugeng Riyadi</h3>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Koordinator Sekretariat Kalurahan & Administrasi Umum Pemerintahan.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6 Pamong Teknis (Jagabaya, Ulu-ulu, Kamituwa, Danarta, Pangripta, Tata Laksana) -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 mb-16">
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-emerald-900/10 dark:border-slate-800 text-center shadow-sm hover:-translate-y-1 transition">
+                    <img src="https://placehold.co/160x160/064e3b/ffffff?text=Jagabaya" alt="Jagabaya" class="w-16 h-16 rounded-full mx-auto object-cover border-2 border-amber-500 mb-2.5">
+                    <span class="text-[10px] font-extrabold uppercase tracking-wider text-amber-700 dark:text-amber-400 bg-amber-50 dark:bg-amber-900/30 px-2 py-0.5 rounded-full">Jagabaya</span>
+                    <h4 class="font-bold text-sm text-slate-900 dark:text-white mt-1.5">Suharto</h4>
+                    <p class="text-[11px] text-slate-500 mt-0.5">Urusan Keamanan & Pemerintahan</p>
+                </div>
+
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-emerald-900/10 dark:border-slate-800 text-center shadow-sm hover:-translate-y-1 transition">
+                    <img src="https://placehold.co/160x160/064e3b/ffffff?text=Ulu-Ulu" alt="Ulu-ulu" class="w-16 h-16 rounded-full mx-auto object-cover border-2 border-amber-500 mb-2.5">
+                    <span class="text-[10px] font-extrabold uppercase tracking-wider text-amber-700 dark:text-amber-400 bg-amber-50 dark:bg-amber-900/30 px-2 py-0.5 rounded-full">Ulu-ulu</span>
+                    <h4 class="font-bold text-sm text-slate-900 dark:text-white mt-1.5">Bambang Sutrisno</h4>
+                    <p class="text-[11px] text-slate-500 mt-0.5">Urusan Pembangunan & Pertanian</p>
+                </div>
+
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-emerald-900/10 dark:border-slate-800 text-center shadow-sm hover:-translate-y-1 transition">
+                    <img src="https://placehold.co/160x160/064e3b/ffffff?text=Kamituwa" alt="Kamituwa" class="w-16 h-16 rounded-full mx-auto object-cover border-2 border-amber-500 mb-2.5">
+                    <span class="text-[10px] font-extrabold uppercase tracking-wider text-amber-700 dark:text-amber-400 bg-amber-50 dark:bg-amber-900/30 px-2 py-0.5 rounded-full">Kamituwa</span>
+                    <h4 class="font-bold text-sm text-slate-900 dark:text-white mt-1.5">Endang Purwanti, S.Pd.</h4>
+                    <p class="text-[11px] text-slate-500 mt-0.5">Urusan Sosial & Budaya</p>
+                </div>
+
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-emerald-900/10 dark:border-slate-800 text-center shadow-sm hover:-translate-y-1 transition">
+                    <img src="https://placehold.co/160x160/065f46/ffffff?text=Danarta" alt="Danarta" class="w-16 h-16 rounded-full mx-auto object-cover border-2 border-emerald-600 mb-2.5">
+                    <span class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-800 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-900/40 px-2 py-0.5 rounded-full">Danarta</span>
+                    <h4 class="font-bold text-sm text-slate-900 dark:text-white mt-1.5">Sri Lestari, S.E.</h4>
+                    <p class="text-[11px] text-slate-500 mt-0.5">Urusan Keuangan Kalurahan</p>
+                </div>
+
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-emerald-900/10 dark:border-slate-800 text-center shadow-sm hover:-translate-y-1 transition">
+                    <img src="https://placehold.co/160x160/065f46/ffffff?text=Pangripta" alt="Pangripta" class="w-16 h-16 rounded-full mx-auto object-cover border-2 border-emerald-600 mb-2.5">
+                    <span class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-800 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-900/40 px-2 py-0.5 rounded-full">Pangripta</span>
+                    <h4 class="font-bold text-sm text-slate-900 dark:text-white mt-1.5">Arif Nugroho, S.Kom.</h4>
+                    <p class="text-[11px] text-slate-500 mt-0.5">Urusan Perencanaan & Program</p>
+                </div>
+
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-emerald-900/10 dark:border-slate-800 text-center shadow-sm hover:-translate-y-1 transition">
+                    <img src="https://placehold.co/160x160/065f46/ffffff?text=Tata+Laksana" alt="Tata Laksana" class="w-16 h-16 rounded-full mx-auto object-cover border-2 border-emerald-600 mb-2.5">
+                    <span class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-800 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-900/40 px-2 py-0.5 rounded-full">Tata Laksana</span>
+                    <h4 class="font-bold text-sm text-slate-900 dark:text-white mt-1.5">Wahyu Hidayat, A.Md.</h4>
+                    <p class="text-[11px] text-slate-500 mt-0.5">Urusan Tata Usaha & Umum</p>
+                </div>
+            </div>
+
+            <!-- Daftar Wilayah Padukuhan + Filter Pencarian -->
+            <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 shadow-sm border border-emerald-900/10 dark:border-slate-800">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+                    <div>
+                        <h3 class="font-serif font-bold text-2xl text-emerald-950 dark:text-white">Wilayah Padukuhan Kalurahan Giring</h3>
+                        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Daftar 8 Padukuhan beserta nama Dukuh dan jumlah RT/RW.</p>
+                    </div>
+                    <div class="relative w-full md:w-72">
+                        <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                        <input type="text" id="search-padukuhan" placeholder="Cari padukuhan atau nama Dukuh..." class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 dark:bg-slate-800 text-sm focus:border-emerald-700 outline-none">
+                    </div>
+                </div>
+
+                <div id="padukuhan-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <!-- Diisi via JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. DATA STATISTIK & DEMOGRAFI INTERAKTIF ==================== -->
+    <section id="demografi" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-24">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+            <span class="text-amber-700 dark:text-amber-400 font-bold text-xs uppercase tracking-widest bg-amber-100 dark:bg-amber-900/40 px-3.5 py-1 rounded-full">Transparansi Data Kependudukan</span>
+            <h2 class="font-serif font-extrabold text-3xl sm:text-4xl text-emerald-950 dark:text-white mt-3">Statistik & Demografi Kalurahan Giring</h2>
+            <p class="text-slate-600 dark:text-slate-400 mt-3 text-sm sm:text-base">Data agregat kependudukan berdasarkan jenis kelamin, kelompok usia, tingkat pendidikan, dan mata pencaharian utama warga.</p>
+        </div>
+
+        <!-- 4 Kartu Utama Demografi -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mb-10">
+            <div class="bg-emerald-900 text-white rounded-3xl p-6 shadow-md border border-amber-500/30">
+                <div class="flex items-center justify-between mb-3">
+                    <span class="text-xs font-bold uppercase tracking-wider text-emerald-200">Total Penduduk</span>
+                    <i data-lucide="users" class="w-5 h-5 text-amber-400"></i>
+                </div>
+                <p class="font-serif font-extrabold text-3xl sm:text-4xl">4.865</p>
+                <p class="text-xs text-emerald-300 mt-1">Jiwa tercatat di SIAK</p>
+            </div>
+
+            <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 shadow-sm border border-emerald-900/10 dark:border-slate-800">
+                <div class="flex items-center justify-between mb-3">
+                    <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Kepala Keluarga</span>
+                    <i data-lucide="home" class="w-5 h-5 text-emerald-700"></i>
+                </div>
+                <p class="font-serif font-extrabold text-3xl sm:text-4xl text-emerald-950 dark:text-white">1.640</p>
+                <p class="text-xs text-slate-500 mt-1">KK tersebar di 8 Padukuhan</p>
+            </div>
+
+            <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 shadow-sm border border-emerald-900/10 dark:border-slate-800">
+                <div class="flex items-center justify-between mb-3">
+                    <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Laki-Laki</span>
+                    <i data-lucide="user" class="w-5 h-5 text-blue-600"></i>
+                </div>
+                <p class="font-serif font-extrabold text-3xl sm:text-4xl text-emerald-950 dark:text-white">2.410</p>
+                <p class="text-xs text-blue-600 font-semibold mt-1">49,54% dari total warga</p>
+            </div>
+
+            <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 shadow-sm border border-emerald-900/10 dark:border-slate-800">
+                <div class="flex items-center justify-between mb-3">
+                    <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Perempuan</span>
+                    <i data-lucide="user-check" class="w-5 h-5 text-amber-600"></i>
+                </div>
+                <p class="font-serif font-extrabold text-3xl sm:text-4xl text-emerald-950 dark:text-white">2.455</p>
+                <p class="text-xs text-amber-600 font-semibold mt-1">50,46% dari total warga</p>
+            </div>
+        </div>
+
+        <!-- Grafik Bar / Progress Visual Interaktif -->
+        <div class="grid lg:grid-cols-2 gap-8">
+            <!-- Mata Pencaharian Warga -->
+            <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 shadow-sm border border-emerald-900/10 dark:border-slate-800 space-y-5">
+                <div class="flex items-center justify-between">
+                    <h3 class="font-serif font-bold text-xl text-emerald-950 dark:text-white">Mata Pencaharian Utama</h3>
+                    <span class="text-xs font-semibold text-emerald-700 bg-emerald-50 dark:bg-emerald-900/40 px-3 py-1 rounded-full">Sektor Ekonomi</span>
+                </div>
+                <div class="space-y-4">
+                    <div>
+                        <div class="flex justify-between text-sm font-semibold mb-1.5">
+                            <span>Pertanian Lahan Kering & Palawija (Padi Gogo, Jagung, Ketela)</span>
+                            <span class="text-emerald-700 dark:text-emerald-400">48%</span>
+                        </div>
+                        <div class="w-full h-3 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                            <div class="bg-emerald-700 h-full rounded-full" style="width: 48%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-sm font-semibold mb-1.5">
+                            <span>Peternakan (Sapi Potong, Kambing Etawa, Unggas)</span>
+                            <span class="text-amber-600">22%</span>
+                        </div>
+                        <div class="w-full h-3 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                            <div class="bg-amber-500 h-full rounded-full" style="width: 22%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-sm font-semibold mb-1.5">
+                            <span>Wiraswasta, Pedagang & Pelaku UMKM Olahan</span>
+                            <span class="text-emerald-600">16%</span>
+                        </div>
+                        <div class="w-full h-3 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                            <div class="bg-emerald-500 h-full rounded-full" style="width: 16%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-sm font-semibold mb-1.5">
+                            <span>ASN, TNI/Polri, Guru & Karyawan Swasta</span>
+                            <span class="text-slate-600 dark:text-slate-400">14%</span>
+                        </div>
+                        <div class="w-full h-3 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                            <div class="bg-slate-500 h-full rounded-full" style="width: 14%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Komposisi Usia & Pendidikan -->
+            <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 shadow-sm border border-emerald-900/10 dark:border-slate-800 space-y-5">
+                <div class="flex items-center justify-between">
+                    <h3 class="font-serif font-bold text-xl text-emerald-950 dark:text-white">Komposisi Kelompok Usia</h3>
+                    <span class="text-xs font-semibold text-amber-700 bg-amber-50 dark:bg-amber-900/40 px-3 py-1 rounded-full">Demografi Usia</span>
+                </div>
+                <div class="space-y-4">
+                    <div>
+                        <div class="flex justify-between text-sm font-semibold mb-1.5">
+                            <span>Usia Anak & Pelajar (0 – 17 Tahun)</span>
+                            <span class="text-emerald-700 dark:text-emerald-400">24% (1.168 Jiwa)</span>
+                        </div>
+                        <div class="w-full h-3 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                            <div class="bg-emerald-600 h-full rounded-full" style="width: 24%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-sm font-semibold mb-1.5">
+                            <span>Usia Produktif (18 – 55 Tahun)</span>
+                            <span class="text-amber-600">56% (2.724 Jiwa)</span>
+                        </div>
+                        <div class="w-full h-3 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                            <div class="bg-amber-500 h-full rounded-full" style="width: 56%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-sm font-semibold mb-1.5">
+                            <span>Pra-Lansia & Lansia (> 55 Tahun)</span>
+                            <span class="text-emerald-800 dark:text-emerald-300">20% (973 Jiwa)</span>
+                        </div>
+                        <div class="w-full h-3 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                            <div class="bg-emerald-800 h-full rounded-full" style="width: 20%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="pt-2 border-t border-slate-100 dark:border-slate-800 flex flex-wrap gap-2 text-xs">
+                    <span class="bg-cream-100 dark:bg-slate-800 px-3 py-1.5 rounded-lg font-medium">SD/Sederajat: <strong>32%</strong></span>
+                    <span class="bg-cream-100 dark:bg-slate-800 px-3 py-1.5 rounded-lg font-medium">SMP: <strong>26%</strong></span>
+                    <span class="bg-cream-100 dark:bg-slate-800 px-3 py-1.5 rounded-lg font-medium">SMA/SMK: <strong>33%</strong></span>
+                    <span class="bg-cream-100 dark:bg-slate-800 px-3 py-1.5 rounded-lg font-medium">Diploma/Sarjana: <strong>9%</strong></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. POTENSI WISATA, BUDAYA & KATALOG UMKM LOKAL ==================== -->
+    <section id="potensi" class="bg-cream-100/80 dark:bg-slate-900/60 py-20 md:py-24 border-y border-emerald-900/10 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-10 gap-6">
+                <div>
+                    <span class="text-amber-700 dark:text-amber-400 font-bold text-xs uppercase tracking-widest bg-amber-100 dark:bg-amber-900/40 px-3.5 py-1 rounded-full">Bela & Beli Produk Lokal Giring</span>
+                    <h2 class="font-serif font-extrabold text-3xl sm:text-4xl text-emerald-950 dark:text-white mt-3">Potensi Budaya, Wisata & Katalog UMKM</h2>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2 text-sm sm:text-base max-w-2xl">Jelajahi kekayaan kuliner khas Gunungkidul, kerajinan tangan, hasil pertanian, hingga seni budaya asli Kalurahan Giring.</p>
+                </div>
+
+                <!-- Filter Kategori UMKM -->
+                <div class="flex flex-wrap gap-2" id="umkm-filters">
+                    <button onclick="filterUMKM('semua', this)" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-emerald-800 text-white shadow-sm transition">Semua</button>
+                    <button onclick="filterUMKM('kuliner', this)" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:bg-emerald-50 transition">Kuliner & Olahan</button>
+                    <button onclick="filterUMKM('kerajinan', this)" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:bg-emerald-50 transition">Kerajinan</button>
+                    <button onclick="filterUMKM('pertanian', this)" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:bg-emerald-50 transition">Pertanian & Ternak</button>
+                    <button onclick="filterUMKM('budaya', this)" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:bg-emerald-50 transition">Seni Budaya & Wisata</button>
+                </div>
+            </div>
+
+            <!-- Grid Katalog UMKM -->
+            <div id="umkm-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Dirender oleh JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. PANDUAN LAYANAN ADMINISTRASI WARGA ==================== -->
+    <section id="layanan" class="bg-emerald-950 text-white py-20 md:py-24 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-amber-300 font-bold text-xs uppercase tracking-widest bg-emerald-900 border border-amber-500/40 px-3.5 py-1 rounded-full">Pelayanan Publik Balai Kalurahan</span>
+                <h2 class="font-serif font-extrabold text-3xl sm:text-4xl mt-3">Panduan & Simulasi Cek Syarat Surat</h2>
+                <p class="text-emerald-200/80 mt-3 text-sm sm:text-base">Pilih jenis layanan administrasi di bawah ini untuk melihat syarat berkas dan melakukan simulasi checklist kelengkapan sebelum menuju Balai Kalurahan Giring.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                <!-- Daftar Jenis Surat (Tabs Vertikal) -->
+                <div class="lg:col-span-5 space-y-2.5" id="service-selector">
+                    <!-- Dirender via JS -->
+                </div>
+
+                <!-- Panel Detail & Checklist Interaktif -->
+                <div class="lg:col-span-7 bg-emerald-900/70 backdrop-blur-md border border-amber-500/30 rounded-3xl p-6 sm:p-8 shadow-xl">
+                    <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-emerald-800">
+                        <div>
+                            <span id="srv-badge" class="text-xs font-bold uppercase tracking-wider text-amber-400">Layanan Kependudukan</span>
+                            <h3 id="srv-title" class="font-serif font-bold text-2xl text-white mt-1">Surat Pengantar KTP-el & Kartu Keluarga (KK)</h3>
+                        </div>
+                        <span id="srv-fee" class="bg-emerald-800 text-emerald-200 text-xs font-bold px-3 py-1.5 rounded-full border border-emerald-700">Biaya: Gratis (Rp 0)</span>
+                    </div>
+
+                    <p class="text-xs sm:text-sm text-emerald-200 mt-4 mb-3 font-semibold">Centang berkas yang sudah Anda siapkan:</p>
+                    <div id="srv-checklist" class="space-y-3 mb-6">
+                        <!-- Checklist items via JS -->
+                    </div>
+
+                    <!-- Status Kesiapan Berkas -->
+                    <div id="srv-status-box" class="p-4 rounded-2xl bg-emerald-950/80 border border-emerald-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                            <p id="srv-progress-text" class="text-sm font-bold text-amber-300">0 dari 4 berkas siap</p>
+                            <p id="srv-progress-sub" class="text-xs text-emerald-300/80 mt-0.5">Silakan centang daftar syarat di atas untuk mengecek kesiapan Anda.</p>
+                        </div>
+                        <button onclick="copyChecklist()" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-emerald-950 font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 shrink-0">
+                            <i data-lucide="copy" class="w-4 h-4"></i> Salin Daftar Syarat
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. BERITA KEGIATAN & ASPIRASI WARGA ==================== -->
+    <section id="berita" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-24">
+        <!-- Kabar Kalurahan & KKN UDB -->
+        <div class="mb-20">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+                <div>
+                    <span class="text-amber-700 dark:text-amber-400 font-bold text-xs uppercase tracking-widest bg-amber-100 dark:bg-amber-900/40 px-3.5 py-1 rounded-full">Warta Kalurahan</span>
+                    <h2 class="font-serif font-extrabold text-3xl sm:text-4xl text-emerald-950 dark:text-white mt-3">Berita Kegiatan & KKN UDB Surakarta</h2>
+                </div>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Dokumentasi pembangunan, kegiatan budaya, dan pengabdian mahasiswa.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Berita 1 -->
+                <article class="bg-white dark:bg-slate-900 rounded-3xl overflow-hidden shadow-sm border border-emerald-900/10 dark:border-slate-800 flex flex-col hover:shadow-md transition">
+                    <div class="relative h-52">
+                        <img src="https://placehold.co/600x400/065f46/fef3c7?text=Peluncuran+Website+Kalurahan+Giring" alt="KKN UDB" class="w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-amber-500 text-emerald-950 text-xs font-extrabold px-3 py-1 rounded-full shadow">Proker KKN UDB</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="flex items-center gap-2 text-xs text-slate-400 mb-2">
+                                <i data-lucide="calendar" class="w-3.5 h-3.5"></i> 05 Desember 2026
+                            </div>
+                            <h3 class="font-serif font-bold text-lg text-slate-900 dark:text-white leading-snug">
+                                Mahasiswa KKN UDB Surakarta Luncurkan Portal Digital Kalurahan Giring & Katalog UMKM Paliyan
+                            </h3>
+                            <p class="text-slate-600 dark:text-slate-400 text-sm mt-2 line-clamp-3">
+                                Tim KKN Universitas Duta Bangsa Surakarta bersama Pamong Kalurahan Giring meresmikan website profil resmi serta pelatihan pemasaran digital bagi pelaku usaha lokal.
+                            </p>
+                        </div>
+                        <button onclick="openNewsModal('Mahasiswa KKN UDB Surakarta Luncurkan Portal Digital Kalurahan Giring & Katalog UMKM Paliyan', '05 Desember 2026', 'Tim KKN UDB Surakarta', 'Sebagai bentuk nyata pengabdian kepada masyarakat di Kapanewon Paliyan, mahasiswa KKN Universitas Duta Bangsa (UDB) Surakarta membangun sistem informasi profil Kalurahan Giring yang responsif dan ramah pengguna. Website ini memuat direktori 8 padukuhan, data demografi, panduan syarat surat administrasi, serta katalog produk UMKM khas Giring seperti thiwul instan, madu ternak, dan kerajinan bambu agar mampu menjangkau pembeli lebih luas melalui WhatsApp.')" class="text-emerald-800 dark:text-amber-400 font-bold text-sm flex items-center gap-1.5 hover:gap-2.5 transition-all">
+                            Baca Selengkapnya <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Berita 2 -->
+                <article class="bg-white dark:bg-slate-900 rounded-3xl overflow-hidden shadow-sm border border-emerald-900/10 dark:border-slate-800 flex flex-col hover:shadow-md transition">
+                    <div class="relative h-52">
+                        <img src="https://placehold.co/600x400/047857/ffffff?text=Tradisi+Rasulan+Kalurahan+Giring" alt="Rasulan Giring" class="w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-emerald-800 text-white text-xs font-bold px-3 py-1 rounded-full shadow">Budaya DIY</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="flex items-center gap-2 text-xs text-slate-400 mb-2">
+                                <i data-lucide="calendar" class="w-3.5 h-3.5"></i> 26 November 2026
+                            </div>
+                            <h3 class="font-serif font-bold text-lg text-slate-900 dark:text-white leading-snug">
+                                Kirab Budaya & Kenduri Agung dalam Rangka Bersih Kalurahan (Rasulan) Giring
+                            </h3>
+                            <p class="text-slate-600 dark:text-slate-400 text-sm mt-2 line-clamp-3">
+                                Seluruh warga dari 8 padukuhan antusias mengikuti kirab gunungan hasil bumi serta pagelaran kesenian jathilan dan karawitan sebagai ungkapan syukur panen.
+                            </p>
+                        </div>
+                        <button onclick="openNewsModal('Kirab Budaya & Kenduri Agung dalam Rangka Bersih Kalurahan (Rasulan) Giring', '26 November 2026', 'Kamituwa Kalurahan Giring', 'Tradisi Rasulan di Kalurahan Giring berlangsung meriah dengan kirab bregada warga dan gunungan hasil pertanian palawija dari masing-masing padukuhan menuju Balai Kalurahan. Kegiatan ini ditutup dengan kenduri bersama sebagai wujud rasa syukur kepada Tuhan Yang Maha Esa atas hasil panen yang melimpah serta doa bersama untuk keselamatan warga.')" class="text-emerald-800 dark:text-amber-400 font-bold text-sm flex items-center gap-1.5 hover:gap-2.5 transition-all">
+                            Baca Selengkapnya <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Berita 3 -->
+                <article class="bg-white dark:bg-slate-900 rounded-3xl overflow-hidden shadow-sm border border-emerald-900/10 dark:border-slate-800 flex flex-col hover:shadow-md transition">
+                    <div class="relative h-52">
+                        <img src="https://placehold.co/600x400/064e3b/ffffff?text=Gerakan+Tanam+Pohon+%26+Ketahanan+Pangan" alt="Ketahanan Pangan" class="w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-emerald-700 text-white text-xs font-bold px-3 py-1 rounded-full shadow">Pembangunan</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="flex items-center gap-2 text-xs text-slate-400 mb-2">
+                                <i data-lucide="calendar" class="w-3.5 h-3.5"></i> 18 November 2026
+                            </div>
+                            <h3 class="font-serif font-bold text-lg text-slate-900 dark:text-white leading-snug">
+                                Optimalisasi Pekarangan Pangan Lestari (P2L) & Penyaluran Bibit Buah Produktif
+                            </h3>
+                            <p class="text-slate-600 dark:text-slate-400 text-sm mt-2 line-clamp-3">
+                                Pemerintah Kalurahan Giring melalui Ulu-ulu menyalurkan bantuan bibit kelengkeng, alpukat, dan sayuran kepada Kelompok Wanita Tani (KWT) di setiap padukuhan.
+                            </p>
+                        </div>
+                        <button onclick="openNewsModal('Optimalisasi Pekarangan Pangan Lestari (P2L) & Penyaluran Bibit Buah Produktif', '18 November 2026', 'Ulu-ulu Kalurahan Giring', 'Dalam rangka mendukung ketahanan pangan keluarga dan penghijauan kawasan perbukitan Paliyan, Pemerintah Kalurahan Giring menyalurkan ratusan bibit tanaman buah produktif dan benih hortikultura kepada Kelompok Wanita Tani (KWT) di 8 padukuhan untuk dimanfaatkan di lahan pekarangan warga.')" class="text-emerald-800 dark:text-amber-400 font-bold text-sm flex items-center gap-1.5 hover:gap-2.5 transition-all">
+                            Baca Selengkapnya <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <!-- Formulir Aspirasi & Pengaduan Warga (Tersimpan di localStorage) -->
+        <div id="aspirasi" class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 md:p-12 shadow-lg border-2 border-emerald-900/10 dark:border-slate-800">
+            <div class="grid lg:grid-cols-12 gap-10">
+                <div class="lg:col-span-6 space-y-5">
+                    <div>
+                        <span class="text-amber-700 dark:text-amber-400 font-bold text-xs uppercase tracking-widest bg-amber-100 dark:bg-amber-900/40 px-3 py-1 rounded-full">Suara Warga Giring</span>
+                        <h3 class="font-serif font-extrabold text-2xl sm:text-3xl text-emerald-950 dark:text-white mt-3">Layanan Aspirasi & Pengaduan Warga</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mt-2">Sampaikan usulan pembangunan, laporan kerusakan fasilitas umum, atau masukan pelayanan langsung kepada Pamong Kalurahan Giring.</p>
+                    </div>
+
+                    <form id="aspirasi-form" class="space-y-4">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="asp-nama" class="block text-xs font-bold text-slate-700 dark:text-slate-300 uppercase mb-1.5">Nama Warga *</label>
+                                <input type="text" id="asp-nama" required placeholder="Nama lengkap Anda" class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 dark:bg-slate-800 text-sm focus:border-emerald-700 outline-none">
+                            </div>
+                            <div>
+                                <label for="asp-padukuhan" class="block text-xs font-bold text-slate-700 dark:text-slate-300 uppercase mb-1.5">Asal Padukuhan *</label>
+                                <select id="asp-padukuhan" required class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 dark:bg-slate-800 text-sm focus:border-emerald-700 outline-none">
+                                    <option value="">-- Pilih Padukuhan --</option>
+                                    <option value="Padukuhan Giring">Padukuhan Giring</option>
+                                    <option value="Padukuhan Kendal">Padukuhan Kendal</option>
+                                    <option value="Padukuhan Klumpit">Padukuhan Klumpit</option>
+                                    <option value="Padukuhan Singkil">Padukuhan Singkil</option>
+                                    <option value="Padukuhan Sokokerep">Padukuhan Sokokerep</option>
+                                    <option value="Padukuhan Karang">Padukuhan Karang</option>
+                                    <option value="Padukuhan Nglaban">Padukuhan Nglaban</option>
+                                    <option value="Padukuhan Sempu">Padukuhan Sempu</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="asp-kategori" class="block text-xs font-bold text-slate-700 dark:text-slate-300 uppercase mb-1.5">Kategori Laporan *</label>
+                            <select id="asp-kategori" required class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 dark:bg-slate-800 text-sm focus:border-emerald-700 outline-none">
+                                <option value="Infrastruktur & Jalan Padukuhan">Infrastruktur & Jalan Padukuhan</option>
+                                <option value="Pelayanan Administrasi Kalurahan">Pelayanan Administrasi Kalurahan</option>
+                                <option value="Pertanian, Air Bersih & Lingkungan">Pertanian, Air Bersih & Lingkungan</option>
+                                <option value="Sosial, Budaya & UMKM">Sosial, Budaya & UMKM</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="asp-isi" class="block text-xs font-bold text-slate-700 dark:text-slate-300 uppercase mb-1.5">Uraian Aspirasi / Laporan *</label>
+                            <textarea id="asp-isi" rows="3" required placeholder="Tuliskan detail laporan atau usulan Anda..." class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 dark:bg-slate-800 text-sm focus:border-emerald-700 outline-none"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-bold text-sm sm:text-base shadow-md border border-amber-500/30 transition flex items-center justify-center gap-2">
+                            <i data-lucide="send" class="w-4 h-4 text-amber-400"></i> Kirim Laporan & Buat Tiket
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Riwayat & Status Tiket Laporan (localStorage) -->
+                <div class="lg:col-span-6 bg-cream-50 dark:bg-slate-800/60 rounded-2xl p-6 border border-emerald-900/10 dark:border-slate-700 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <h4 class="font-serif font-bold text-lg text-emerald-950 dark:text-white flex items-center gap-2">
+                                <i data-lucide="ticket" class="w-5 h-5 text-amber-600"></i> Riwayat & Status Tiket Aspirasi
+                            </h4>
+                            <span class="text-[11px] font-semibold text-slate-500">Tersimpan Otomatis</span>
+                        </div>
+                        <div id="ticket-list" class="space-y-3 max-h-80 overflow-y-auto pr-1">
+                            <!-- Tiket dirender via JS dari localStorage -->
+                        </div>
+                    </div>
+                    <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-4 pt-3 border-t border-slate-200 dark:border-slate-700">
+                        *Setiap laporan yang masuk akan diteruskan kepada Carik & Jagabaya/Ulu-ulu Kalurahan Giring untuk ditindaklanjuti.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 9. FOOTER RESMI ==================== -->
+    <footer class="bg-emerald-950 text-emerald-200 pt-14 pb-8 border-t-4 border-amber-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-12 gap-8 pb-10 border-b border-emerald-900">
+                <div class="md:col-span-5 space-y-3">
+                    <div class="flex items-center gap-3 text-white">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-800 border border-amber-500/50 flex items-center justify-center text-amber-400">
+                            <i data-lucide="shield" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <span class="font-serif font-extrabold text-lg block leading-none">KALURAHAN GIRING</span>
+                            <span class="text-[11px] text-amber-400 font-semibold">Kapanewon Paliyan • Kab. Gunungkidul • DIY</span>
+                        </div>
+                    </div>
+                    <p class="text-xs sm:text-sm text-emerald-200/80 leading-relaxed">
+                        Balai Kalurahan Giring, Kapanewon Paliyan, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta 55871.
+                    </p>
+                    <div class="text-xs text-emerald-300 space-y-1 pt-1">
+                        <p><strong>Email:</strong> kalurahan.giring@gunungkidulkab.go.id</p>
+                        <p><strong>Telepon / WA Layanan:</strong> 0812-2789-5587</p>
+                    </div>
+                </div>
+
+                <div class="md:col-span-3">
+                    <h4 class="text-amber-400 font-bold text-xs uppercase tracking-wider mb-3">Navigasi Cepat</h4>
+                    <ul class="space-y-2 text-xs sm:text-sm">
+                        <li><a href="#profil" class="hover:text-white transition">Sejarah & Visi Misi</a></li>
+                        <li><a href="#pemerintahan" class="hover:text-white transition">Pamong & 8 Padukuhan</a></li>
+                        <li><a href="#demografi" class="hover:text-white transition">Statistik Kependudukan</a></li>
+                        <li><a href="#potensi" class="hover:text-white transition">Katalog UMKM & Budaya</a></li>
+                        <li><a href="#layanan" class="hover:text-white transition">Syarat Layanan Surat</a></li>
+                    </ul>
+                </div>
+
+                <div class="md:col-span-4">
+                    <h4 class="text-amber-400 font-bold text-xs uppercase tracking-wider mb-3">Jam Operasional Balai Kalurahan</h4>
+                    <div class="bg-emerald-900/60 p-4 rounded-2xl border border-emerald-800 text-xs sm:text-sm space-y-1.5">
+                        <div class="flex justify-between">
+                            <span>Senin – Kamis</span>
+                            <span class="font-bold text-white">08.00 – 15.30 WIB</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Jumat</span>
+                            <span class="font-bold text-white">08.00 – 14.30 WIB</span>
+                        </div>
+                        <div class="flex justify-between text-emerald-400">
+                            <span>Sabtu – Minggu</span>
+                            <span>Libur Pelayanan Kantor</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-emerald-300/80 gap-3 text-center sm:text-left">
+                <p>&copy; 2026 Pemerintah Kalurahan Giring, Kapanewon Paliyan, Gunungkidul, DIY.</p>
+                <p class="bg-emerald-900/80 border border-amber-500/30 text-amber-300 px-3.5 py-1.5 rounded-full font-semibold">
+                    Dikembangkan oleh Tim KKN Universitas Duta Bangsa (UDB) Surakarta
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MODAL DETAIL UMKM & BERITA ==================== -->
+    <div id="custom-modal" class="fixed inset-0 z-50 hidden bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white dark:bg-slate-900 rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl border border-amber-500/30">
+            <div class="relative">
+                <img id="modal-img" src="" alt="Detail" class="w-full h-56 object-cover">
+                <button onclick="closeModal()" aria-label="Tutup Modal" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-slate-900/80 text-white flex items-center justify-center hover:bg-slate-900 transition">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+                <span id="modal-badge" class="absolute bottom-3 left-3 bg-amber-500 text-emerald-950 text-xs font-extrabold px-3 py-1 rounded-full"></span>
+            </div>
+            <div class="p-6 space-y-3">
+                <h3 id="modal-title" class="font-serif font-bold text-xl text-slate-900 dark:text-white"></h3>
+                <p id="modal-meta" class="text-xs font-bold text-emerald-700 dark:text-amber-400"></p>
+                <p id="modal-desc" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed"></p>
+                <div id="modal-action" class="pt-3"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== TOAST NOTIFICATION ==================== -->
+    <div id="toast-box" class="fixed bottom-5 right-5 z-50 hidden">
+        <div class="bg-emerald-950 text-white px-5 py-3.5 rounded-2xl shadow-xl border border-amber-500/50 flex items-center gap-3 max-w-sm">
+            <i data-lucide="check-circle-2" class="w-6 h-6 text-amber-400 shrink-0"></i>
+            <p id="toast-message" class="text-sm font-medium"></p>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT INTERAKTIF ==================== -->
+    <script>
+        lucide.createIcons();
+
+        // 1. Dark Mode Toggle
+        const htmlEl = document.documentElement;
+        const themeToggle = document.getElementById('theme-toggle');
+        const themeToggleMobile = document.getElementById('theme-toggle-mobile');
+        const darkIcon = document.getElementById('theme-icon-dark');
+        const lightIcon = document.getElementById('theme-icon-light');
+
+        function toggleTheme() {
+            htmlEl.classList.toggle('dark');
+            const isDark = htmlEl.classList.contains('dark');
+            localStorage.setItem('giring-theme', isDark ? 'dark' : 'light');
+            if (darkIcon && lightIcon) {
+                darkIcon.classList.toggle('hidden', isDark);
+                lightIcon.classList.toggle('hidden', !isDark);
+            }
+        }
+        if (localStorage.getItem('giring-theme') === 'dark') {
+            htmlEl.classList.add('dark');
+            if (darkIcon && lightIcon) {
+                darkIcon.classList.add('hidden');
+                lightIcon.classList.remove('hidden');
+            }
+        }
+        themeToggle?.addEventListener('click', toggleTheme);
+        themeToggleMobile?.addEventListener('click', toggleTheme);
+
+        // 2. Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+        // 3. Profil Tabs
+        function switchProfileTab(tabName) {
+            document.querySelectorAll('.profile-content').forEach(el => el.classList.add('hidden'));
+            document.querySelectorAll('.profile-tab').forEach(btn => {
+                btn.classList.remove('tab-active');
+                btn.classList.add('text-slate-600', 'dark:text-slate-400');
+            });
+            document.getElementById('content-' + tabName).classList.remove('hidden');
+            const active = document.getElementById('tab-' + tabName);
+            active.classList.add('tab-active');
+            active.classList.remove('text-slate-600', 'dark:text-slate-400');
+        }
+
+        // 4. Data 8 Padukuhan Kalurahan Giring + Filter Pencarian
+        const padukuhanData = [
+            { nama: "Padukuhan Giring", dukuh: "Bapak Suyatno", rw: "2 RW", rt: "6 RT", ket: "Pusat Balai Kalurahan" },
+            { nama: "Padukuhan Kendal", dukuh: "Bapak Marjuki", rw: "2 RW", rt: "5 RT", ket: "Sentra Pertanian Palawija" },
+            { nama: "Padukuhan Klumpit", dukuh: "Bapak Tukiman", rw: "2 RW", rt: "6 RT", ket: "Sentra Kerajinan Bambu" },
+            { nama: "Padukuhan Singkil", dukuh: "Ibu Warsini", rw: "1 RW", rt: "4 RT", ket: "Sentra Olahan Thiwul" },
+            { nama: "Padukuhan Sokokerep", dukuh: "Bapak Supriyanto", rw: "2 RW", rt: "5 RT", ket: "Kawasan Perbukitan Karst" },
+            { nama: "Padukuhan Karang", dukuh: "Bapak Dalimin", rw: "1 RW", rt: "4 RT", ket: "Sentra Ternak Sapi & Kambing" },
+            { nama: "Padukuhan Nglaban", dukuh: "Bapak Wagiman", rw: "1 RW", rt: "4 RT", ket: "Paguyuban Karawitan" },
+            { nama: "Padukuhan Sempu", dukuh: "Bapak Haryanto", rw: "1 RW", rt: "4 RT", ket: "Budidaya Madu & Buah" }
+        ];
+
+        function renderPadukuhan(keyword = '') {
+            const grid = document.getElementById('padukuhan-grid');
+            grid.innerHTML = '';
+            const filtered = padukuhanData.filter(p =>
+                p.nama.toLowerCase().includes(keyword.toLowerCase()) ||
+                p.dukuh.toLowerCase().includes(keyword.toLowerCase())
+            );
+            if (filtered.length === 0) {
+                grid.innerHTML = `<p class="col-span-full text-center text-sm text-slate-500 py-6">Padukuhan atau nama Dukuh tidak ditemukan.</p>`;
+                return;
+            }
+            filtered.forEach(p => {
+                grid.innerHTML += `
+                    <div class="p-4 rounded-2xl bg-cream-50 dark:bg-slate-800 border border-emerald-900/10 dark:border-slate-700 hover:border-amber-500/60 transition">
+                        <div class="flex items-center justify-between mb-1.5">
+                            <span class="font-serif font-bold text-base text-emerald-950 dark:text-white">${p.nama}</span>
+                            <span class="text-[11px] font-bold bg-emerald-800 text-amber-300 px-2 py-0.5 rounded-full">${p.rw} / ${p.rt}</span>
+                        </div>
+                        <p class="text-xs font-semibold text-slate-700 dark:text-slate-300">Dukuh: ${p.dukuh}</p>
+                        <p class="text-[11px] text-amber-700 dark:text-amber-400 mt-1">${p.ket}</p>
+                    </div>
+                `;
+            });
+        }
+        renderPadukuhan();
+        document.getElementById('search-padukuhan').addEventListener('input', (e) => renderPadukuhan(e.target.value));
+
+        // 5. Katalog Potensi & UMKM Kalurahan Giring
+        const umkmData = [
+            {
+                id: 1,
+                title: "Thiwul Instan & Gatot Legit Giring",
+                cat: "kuliner",
+                catLabel: "Kuliner & Olahan",
+                owner: "UMKM Sekar Melati (Padukuhan Singkil)",
+                price: "Rp 15.000 / kemasan 400g",
+                phone: "6281227895501",
+                img: "https://placehold.co/600x400/065f46/fef3c7?text=Thiwul+%26+Gatot+Instan+Giring",
+                desc: "Olahan singkong pilihan asli perbukitan Paliyan yang diproses secara higienis menjadi thiwul instan dan gatot manis siap kukus dengan varian gula aren asli dan pandan."
+            },
+            {
+                id: 2,
+                title: "Keripik Singkong & Pisang Raja Renyah",
+                cat: "kuliner",
+                catLabel: "Kuliner & Olahan",
+                owner: "Kelompok KWT Lestari (Padukuhan Giring)",
+                price: "Rp 12.000 / bungkus",
+                phone: "6281227895502",
+                img: "https://placehold.co/600x400/047857/ffffff?text=Keripik+Singkong+%26+Pisang",
+                desc: "Camilan renyah hasil olahan panen kebun warga Giring dengan varian rasa original gurih bawang, balado, dan manis gula jawa tanpa bahan pengawet."
+            },
+            {
+                id: 3,
+                title: "Kerajinan Anyaman Bambu & Besek",
+                cat: "kerajinan",
+                catLabel: "Kerajinan",
+                owner: "Paguyuban Pengrajin Klumpit",
+                price: "Mulai Rp 7.500 / pasang",
+                phone: "6281227895503",
+                img: "https://placehold.co/600x400/92400e/fef3c7?text=Kerajinan+Anyaman+Bambu",
+                desc: "Kerajinan besek bambu halus, tampah, dan keranjang parcel ramah lingkungan buatan pengrajin terampil Padukuhan Klumpit. Melayani pesanan partai besar."
+            },
+            {
+                id: 4,
+                title: "Madu Hutan & Ternak Apis Cerana",
+                cat: "pertanian",
+                catLabel: "Pertanian & Ternak",
+                owner: "Kelompok Tani Hutan Sempu",
+                price: "Rp 75.000 / botol 300ml",
+                phone: "6281227895504",
+                img: "https://placehold.co/600x400/b45309/ffffff?text=Madu+Murni+Paliyan",
+                desc: "Madu murni nektar bunga kaliandra dan kayu putih yang dibudidayakan di kawasan hijau Padukuhan Sempu, Kapanewon Paliyan."
+            },
+            {
+                id: 5,
+                title: "Kesenian Jathilan & Karawitan Giring",
+                cat: "budaya",
+                catLabel: "Seni Budaya & Wisata",
+                owner: "Paguyuban Seni Turonggo Mudho",
+                price: "Paket Tanggapan / Pentas Budaya",
+                phone: "6281227895505",
+                img: "https://placehold.co/600x400/064e3b/fbbf24?text=Kesenian+Jathilan+%26+Karawitan",
+                desc: "Kelompok seni tradisional Jathilan dan Karawitan asli Kalurahan Giring yang aktif tampil dalam acara Rasulan, hajatan warga, maupun festival budaya Gunungkidul."
+            },
+            {
+                id: 6,
+                title: "Bibit & Hasil Panen Palawija Organik",
+                cat: "pertanian",
+                catLabel: "Pertanian & Ternak",
+                owner: "Gapoktan Tani Makmur Kendal",
+                price: "Harga Grosir / Eceran",
+                phone: "6281227895506",
+                img: "https://placehold.co/600x400/065f46/ffffff?text=Hasil+Pertanian+Palawija",
+                desc: "Menyediakan kacang tanah, kedelai lokal, jagung pipil, dan gaplek berkualitas tinggi langsung dari petani Kalurahan Giring."
+            }
+        ];
+
+        function renderUMKM(filter = 'semua') {
+            const grid = document.getElementById('umkm-grid');
+            grid.innerHTML = '';
+            const items = filter === 'semua' ? umkmData : umkmData.filter(u => u.cat === filter);
+
+            items.forEach(item => {
+                grid.innerHTML += `
+                    <div class="bg-white dark:bg-slate-900 rounded-3xl overflow-hidden shadow-sm border border-emerald-900/10 dark:border-slate-800 flex flex-col hover:shadow-lg transition group">
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="${item.img}" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                            <span class="absolute top-3 left-3 bg-emerald-950/90 text-amber-300 text-xs font-bold px-3 py-1 rounded-full border border-amber-500/30">
+                                ${item.catLabel}
+                            </span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                            <div>
+                                <h3 class="font-serif font-bold text-lg text-slate-900 dark:text-white">${item.title}</h3>
+                                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">${item.owner}</p>
+                                <p class="text-sm font-extrabold text-emerald-800 dark:text-amber-400 mt-2">${item.price}</p>
+                            </div>
+                            <div class="flex gap-2">
+                                <button onclick="openUMKMModal(${item.id})" class="flex-1 py-2.5 px-3 rounded-xl bg-cream-100 dark:bg-slate-800 hover:bg-emerald-50 text-slate-800 dark:text-slate-200 font-bold text-xs transition">
+                                    Detail
+                                </button>
+                                <a href="https://wa.me/${item.phone}?text=Sugeng%20siang%20${encodeURIComponent(item.owner)},%20kula%20badhe%20pesen%20${encodeURIComponent(item.title)}%20saking%20Website%20Kalurahan%20Giring." target="_blank" rel="noopener noreferrer"
+                                   class="flex-1 py-2.5 px-3 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-bold text-xs transition flex items-center justify-center gap-1.5">
+                                    <i data-lucide="message-circle" class="w-3.5 h-3.5 text-amber-400"></i> WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+            lucide.createIcons();
+        }
+
+        function filterUMKM(cat, btnEl) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('bg-emerald-800', 'text-white');
+                btn.classList.add('bg-white', 'dark:bg-slate-800', 'text-slate-700', 'dark:text-slate-200', 'border', 'border-slate-200', 'dark:border-slate-700');
+            });
+            btnEl.classList.remove('bg-white', 'dark:bg-slate-800', 'text-slate-700', 'dark:text-slate-200', 'border', 'border-slate-200', 'dark:border-slate-700');
+            btnEl.classList.add('bg-emerald-800', 'text-white');
+            renderUMKM(cat);
+        }
+        renderUMKM('semua');
+
+        // 6. Layanan Administrasi Warga & Simulasi Checklist Berkas
+        const servicesData = [
+            {
+                id: 'ktp-kk',
+                badge: 'Administrasi Kependudukan',
+                title: 'Pengantar KTP-el & Kartu Keluarga (KK)',
+                fee: 'Gratis (Rp 0) • Estimasi 15 Menit',
+                reqs: [
+                    'Surat Pengantar dari Ketua RT dan diketahui Dukuh setempat',
+                    'Fotokopi Kartu Keluarga (KK) lama / terbaru',
+                    'Fotokopi Buku Nikah / Akta Kelahiran (untuk perubahan/penambahan anggota)',
+                    'KTP-el lama asli atau Surat Kehilangan Polsek (jika hilang)'
+                ]
+            },
+            {
+                id: 'sku',
+                badge: 'Layanan Ekonomi & UMKM',
+                title: 'Surat Keterangan Usaha (SKU)',
+                fee: 'Gratis (Rp 0) • Estimasi 15 Menit',
+                reqs: [
+                    'Surat Pengantar dari Ketua RT/Dukuh setempat',
+                    'Fotokopi KTP-el dan Kartu Keluarga (KK) pemohon',
+                    'Foto tempat/lokasi kegiatan usaha di wilayah Kalurahan Giring',
+                    'Mengisi blangko permohonan SKU di loket Tata Laksana'
+                ]
+            },
+            {
+                id: 'sktm',
+                badge: 'Layanan Sosial & Pendidikan',
+                title: 'Surat Keterangan Tidak Mampu (SKTM)',
+                fee: 'Gratis (Rp 0) • Estimasi 20 Menit',
+                reqs: [
+                    'Surat Pengantar dari Ketua RT dan Dukuh setempat',
+                    'Fotokopi KTP-el dan Kartu Keluarga (KK)',
+                    'Surat Pernyataan Tidak Mampu bermaterai Rp 10.000',
+                    'Dokumen pendukung keperluan (surat sekolah/rumah sakit)'
+                ]
+            },
+            {
+                id: 'nikah',
+                badge: 'Layanan Pencatatan Sipil',
+                title: 'Surat Pengantar Nikah (Model N1 – N4)',
+                fee: 'Gratis (Rp 0) • Estimasi 30 Menit',
+                reqs: [
+                    'Surat Pengantar dari Ketua RT dan Dukuh setempat',
+                    'Fotokopi KTP-el, KK, dan Akta Kelahiran calon mempelai',
+                    'Fotokopi KTP-el kedua orang tua calon mempelai',
+                    'Pas foto berwarna ukuran 2x3 (4 lembar) & 4x6 (2 lembar)'
+                ]
+            },
+            {
+                id: 'domisili',
+                badge: 'Layanan Kependudukan',
+                title: 'Surat Keterangan Domisili Warga',
+                fee: 'Gratis (Rp 0) • Estimasi 15 Menit',
+                reqs: [
+                    'Surat Pengantar dari Ketua RT dan Dukuh setempat',
+                    'Fotokopi KTP-el dan Kartu Keluarga (KK) asal',
+                    'Surat Keterangan Pindah (jika pendatang dari luar Kalurahan Giring)'
+                ]
+            }
+        ];
+
+        let currentService = servicesData[0];
+
+        function renderServiceSelector() {
+            const container = document.getElementById('service-selector');
+            container.innerHTML = '';
+            servicesData.forEach(srv => {
+                const isActive = srv.id === currentService.id;
+                container.innerHTML += `
+                    <button onclick="selectService('${srv.id}')" 
+                        class="w-full text-left px-5 py-4 rounded-2xl transition flex items-center justify-between gap-3 border ${isActive ? 'bg-amber-500 text-emerald-950 font-extrabold border-amber-400 shadow-md' : 'bg-emerald-900/50 text-emerald-100 hover:bg-emerald-900 border-emerald-800 font-semibold'}">
+                        <span class="text-sm sm:text-base">${srv.title}</span>
+                        <i data-lucide="chevron-right" class="w-5 h-5 shrink-0 ${isActive ? 'text-emerald-950' : 'text-amber-400'}"></i>
+                    </button>
+                `;
+            });
+            lucide.createIcons();
+        }
+
+        function selectService(id) {
+            currentService = servicesData.find(s => s.id === id) || servicesData[0];
+            renderServiceSelector();
+
+            document.getElementById('srv-badge').textContent = currentService.badge;
+            document.getElementById('srv-title').textContent = currentService.title;
+            document.getElementById('srv-fee').textContent = currentService.fee;
+
+            const listEl = document.getElementById('srv-checklist');
+            listEl.innerHTML = '';
+            currentService.reqs.forEach((req, idx) => {
+                listEl.innerHTML += `
+                    <label class="flex items-start gap-3 p-3.5 rounded-xl bg-emerald-950/60 border border-emerald-800/80 cursor-pointer hover:border-amber-500/50 transition">
+                        <input type="checkbox" onchange="updateChecklistProgress()" class="srv-check mt-0.5 w-4 h-4 accent-amber-500 rounded">
+                        <span class="text-xs sm:text-sm text-emerald-100">${req}</span>
+                    </label>
+                `;
+            });
+            updateChecklistProgress();
+        }
+
+        function updateChecklistProgress() {
+            const checks = document.querySelectorAll('.srv-check');
+            const total = checks.length;
+            const checked = Array.from(checks).filter(c => c.checked).length;
+
+            document.getElementById('srv-progress-text').textContent = `${checked} dari ${total} berkas syarat sudah siap`;
+            document.getElementById('srv-progress-sub').textContent = checked === total
+                ? 'Lengkap! Anda sudah siap datang ke Balai Kalurahan Giring pada jam kerja.'
+                : 'Centang daftar syarat di atas untuk mengecek kelengkapan berkas Anda.';
+        }
+
+        function copyChecklist() {
+            const text = `Syarat ${currentService.title} - Balai Kalurahan Giring:\n` +
+                currentService.reqs.map((r, i) => `${i + 1}. ${r}`).join('\n');
+            const temp = document.createElement('textarea');
+            temp.value = text;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+            showToast('Daftar syarat berhasil disalin ke clipboard!');
+        }
+
+        selectService('ktp-kk');
+
+        // 7. Modal UMKM & Berita
+        const modal = document.getElementById('custom-modal');
+        function openUMKMModal(id) {
+            const item = umkmData.find(u => u.id === id);
+            if (!item) return;
+            document.getElementById('modal-img').src = item.img;
+            document.getElementById('modal-badge').textContent = item.catLabel;
+            document.getElementById('modal-title').textContent = item.title;
+            document.getElementById('modal-meta').textContent = `${item.owner} • ${item.price}`;
+            document.getElementById('modal-desc').textContent = item.desc;
+            document.getElementById('modal-action').innerHTML = `
+                <a href="https://wa.me/${item.phone}?text=Sugeng%20siang%20${encodeURIComponent(item.owner)},%20kula%20badhe%20pesen%20${encodeURIComponent(item.title)}%20saking%20Website%20Kalurahan%20Giring." target="_blank" rel="noopener noreferrer"
+                   class="w-full py-3 px-4 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-bold text-sm flex items-center justify-center gap-2 transition">
+                    <i data-lucide="message-circle" class="w-4 h-4 text-amber-400"></i> Pesan Langsung via WhatsApp
+                </a>
+            `;
+            modal.classList.remove('hidden');
+            lucide.createIcons();
+        }
+
+        function openNewsModal(title, date, author, content) {
+            document.getElementById('modal-img').src = "https://placehold.co/600x400/065f46/fef3c7?text=Warta+Kalurahan+Giring";
+            document.getElementById('modal-badge').textContent = "Warta Kalurahan";
+            document.getElementById('modal-title').textContent = title;
+            document.getElementById('modal-meta').textContent = `${date} • Oleh: ${author}`;
+            document.getElementById('modal-desc').textContent = content;
+            document.getElementById('modal-action').innerHTML = `
+                <button onclick="closeModal()" class="w-full py-2.5 px-4 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-white font-bold text-sm">Tutup Berita</button>
+            `;
+            modal.classList.remove('hidden');
+        }
+
+        function closeModal() { modal.classList.add('hidden'); }
+        modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+
+        // 8. Sistem Tiket Aspirasi Warga (localStorage)
+        const STORAGE_KEY = 'kalurahan_giring_tickets_v1';
+        const defaultTickets = [
+            {
+                code: 'GRG-2026-001',
+                nama: 'Bapak Darmanto',
+                padukuhan: 'Padukuhan Kendal',
+                kategori: 'Infrastruktur & Jalan Padukuhan',
+                isi: 'Mohon pengecekan lampu penerangan jalan di tikungan menuju balai padukuhan Kendal karena mati sejak hujan deras kemarin.',
+                status: 'Ditindaklanjuti Jagabaya',
+                waktu: '03 Des 2026'
+            },
+            {
+                code: 'GRG-2026-002',
+                nama: 'Ibu Sulastri',
+                padukuhan: 'Padukuhan Singkil',
+                kategori: 'Sosial, Budaya & UMKM',
+                isi: 'Usulan pelatihan pengemasan produk thiwul instan dan pembuatan label PIRT bersama mahasiswa KKN UDB.',
+                status: 'Selesai Terlaksana',
+                waktu: '01 Des 2026'
+            }
+        ];
+
+        function getTickets() {
+            const saved = localStorage.getItem(STORAGE_KEY);
+            if (!saved) {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(defaultTickets));
+                return defaultTickets;
+            }
+            return JSON.parse(saved);
+        }
+
+        function renderTickets() {
+            const list = document.getElementById('ticket-list');
+            const tickets = getTickets();
+            list.innerHTML = '';
+            tickets.forEach(t => {
+                const isDone = t.status.includes('Selesai');
+                list.innerHTML += `
+                    <div class="bg-white dark:bg-slate-900 p-4 rounded-xl border border-emerald-900/10 dark:border-slate-700 text-xs space-y-1.5 shadow-sm">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="font-extrabold text-emerald-900 dark:text-amber-400">#${t.code} • ${t.nama}</span>
+                            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold ${isDone ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'}">${t.status}</span>
+                        </div>
+                        <p class="text-[11px] font-semibold text-slate-500">${t.padukuhan} • ${t.kategori} (${t.waktu})</p>
+                        <p class="text-slate-700 dark:text-slate-300 leading-relaxed">${t.isi}</p>
+                    </div>
+                `;
+            });
+        }
+        renderTickets();
+
+        document.getElementById('aspirasi-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const nama = document.getElementById('asp-nama').value.trim();
+            const padukuhan = document.getElementById('asp-padukuhan').value;
+            const kategori = document.getElementById('asp-kategori').value;
+            const isi = document.getElementById('asp-isi').value.trim();
+            if (!nama || !padukuhan || !isi) return;
+
+            const tickets = getTickets();
+            const nextNum = String(tickets.length + 1).padStart(3, '0');
+            const newTicket = {
+                code: `GRG-2026-${nextNum}`,
+                nama,
+                padukuhan,
+                kategori,
+                isi,
+                status: 'Menunggu Verifikasi Carik',
+                waktu: 'Hari ini'
+            };
+
+            tickets.unshift(newTicket);
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(tickets));
+            renderTickets();
+            this.reset();
+            showToast(`Matur nuwun! Tiket aspirasi #${newTicket.code} berhasil dibuat.`);
+        });
+
+        function showToast(msg) {
+            const box = document.getElementById('toast-box');
+            document.getElementById('toast-message').textContent = msg;
+            box.classList.remove('hidden');
+            setTimeout(() => box.classList.add('hidden'), 4000);
+        }
+    </script>
+</body>
+</html>
